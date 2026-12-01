@@ -13,7 +13,7 @@
   time { font-size: .9rem; opacity: .7; }
   img { max-width: 100%; }
   pre { overflow-x: auto; padding: .6rem; border: 1px solid; }
-  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .95em; }
+  code { font-family: "Courier New", Courier, monospace; font-size: .95em; }
   blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid; }
   ul.posts { list-style: none; padding: 0; }
   ul.posts li { margin-bottom: .6rem; }
@@ -21,7 +21,7 @@
 </style>
 </head>
 <body>
-<header><a href="{{ '/' | relative_url }}">{{ site.title }}</a></header>
+<header><a href="{{ '/' | relative_url }}">{{ site.title }}</a> <a href="{{ '/about/' | relative_url }}">about</a></header>
 <main>
 {% if page.date %}
 <h1>{{ page.title }}</h1>
