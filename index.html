@@ -3,6 +3,6 @@ layout: default
 ---
 <ul class="posts">
 {% for post in site.posts %}
-<li><time>{{ post.date | date: "%Y-%m-%d" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+<li><time>{{ post.date | date: "%Y-%m-%d" }}</time><a href="{{ post.url | relative_url }}">{{ post.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}</a></li>
 {% endfor %}
 </ul>
